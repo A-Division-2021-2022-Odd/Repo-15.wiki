@@ -5,7 +5,8 @@
 |3.| Mohammad Roshan| 01fe21bar004| 164| 01fe21bar004@kletech.ac.in | 6363073877|
 |4.| Adeesh | 01fe21bme007| 132| 01fe21bme007@kletech.ac.in  |8762681595|
 
-**Introduction**
+# **Introduction**
+
 The opportunity to explore materials and discover their potential is constantly evolving. an inquistive and curious mind is needed to ensure that materials continue to push creative boundaries while still remaining functional under the decorative we deal with the project using components of mechatronics .
 
 the goal of this module is to move from the defining the problem to designing a solution. we begin by learning about the exploration phase , and we will  exit this phase with a number of design concepts for peer review .
