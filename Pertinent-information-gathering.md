@@ -2,7 +2,7 @@
 
 |SL.NO|Project Name| ELECTRICAL COMPONENT | MECHANICAL COMPONENT| Mechanism/working Principle Identified|Links|
 |:---:|:---:|:---:|:---:|:---:|:---:
-|1)||-|Ball Bearing|The function of a ball bearing is to connect two machine members that move relative to one another in such a manner that the frictional resistance to motion is minimal. In many applications one of the members is a rotating shaft and the other a fixed housing.|https://www.britannica.com/technology/ball-bearing|
+|1)|FOCUSED SPRAYING BOT|wireless camera,moisture sensor,ultrasonic sensor,LCD display, Arduino microcontroller|DC motor and its drivers,pump for pesticide sprayer, battery and solar panel|This controller unit is programmed to control the Agribot. For mixing pest in the tank motors we used. With this multiple motors we spray pesticide by sprayer mechanism|https://www.researchgate.net/publication/354810357_Low_Cost_Agribot_for_Precision_Farming_Focused_Spraying_on_Agri-land|
 
 
 
