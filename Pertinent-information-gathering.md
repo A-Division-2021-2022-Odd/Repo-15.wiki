@@ -1,8 +1,8 @@
 ### Pertinent Information Gathering
 
-|SL.NO| ELECTRICAL COMPONENT | MECHANICAL COMPONENT| Mechanism/working Principle Identified|Links|
-|:---:|:---:|:---:|:---:|:---:|
-|1)|-|Ball Bearing|The function of a ball bearing is to connect two machine members that move relative to one another in such a manner that the frictional resistance to motion is minimal. In many applications one of the members is a rotating shaft and the other a fixed housing.|https://www.britannica.com/technology/ball-bearing|
+|SL.NO|Project Name| ELECTRICAL COMPONENT | MECHANICAL COMPONENT| Mechanism/working Principle Identified|Links|
+|:---:|:---:|:---:|:---:|:---:|:---:
+|1)||-|Ball Bearing|The function of a ball bearing is to connect two machine members that move relative to one another in such a manner that the frictional resistance to motion is minimal. In many applications one of the members is a rotating shaft and the other a fixed housing.|https://www.britannica.com/technology/ball-bearing|
 
 
 
