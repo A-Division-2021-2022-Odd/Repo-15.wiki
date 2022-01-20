@@ -14,8 +14,8 @@
 
 |Design objectives|weights|design 1|design 2|design 3|design 4|
 |---|---|---|---|---|---|
-|movemenet|||||
-|spraying||||||
-|size|||||
-|safty|||||
-|user friendly||||
+|movemenet|8||||
+|spraying|8|||||
+|size|5||||
+|safty|5||||
+|user friendly|5|||
