@@ -3,6 +3,9 @@
 |SL.NO|Project Name| ELECTRICAL COMPONENT | MECHANICAL COMPONENT| Mechanism/working Principle Identified|Links|
 |:---:|:---:|:---:|:---:|:---:|:---:
 |1)|FOCUSED SPRAYING BOT|wireless camera,moisture sensor,ultrasonic sensor,LCD display, Arduino microcontroller|DC motor and its drivers,pump for pesticide sprayer, battery and solar panel|This controller unit is programmed to control the Agribot. For mixing pest in the tank motors we used. With this multiple motors we spray pesticide by sprayer mechanism|https://www.researchgate.net/publication/354810357_Low_Cost_Agribot_for_Precision_Farming_Focused_Spraying_on_Agri-land|
+|2)|SMART PESTICIDE SPRAYING ROBOT|Arduino uno microcontroller board,L293D motor control board,float sensor,USB webcam,bluetooth module|DC motor,peristaltic motor of sprayer|Bluetooth module connects to the digital key of Arduino UNO, which receives the signal installed on the operator's Smartphone from the Android app. The floating sensor and submersible pump were mounted inside the pesticide tank. The submersible pump is linked to one end of the tiny diameter pipe and the other end is linked to the sprayer nozzle.|https://www.ijrte.org/wp-content/uploads/papers/v8i5/E6343018520.pdf|
+|3)|Arduino based pesticide spraying robot|Propeller,. Wireless Camera,GSM Module,Arduino Uno board, L398d Motor Driver module, Bluetooth Module (HC-05),GPS,Water float sensor,|water pump that is used to spray,tank,fogger,Solar Panel,|To design a mechanism for spraying and managing
+parameters like spraying pace manage, monitoring tank status, deliver a pesticide/fertilizer spraying tank on it and maybe pass across the fields, change the height of spraying the usage of liner traversing mechanisms, this can permit the advanced system to spray at distinctive heights for one among a kind plants and so forth|https://www.irjet.net/archives/V6/i12/IRJET-V6I1247.pdf|
 
 
 
