@@ -1,4 +1,4 @@
-### Pertinent Information Gathering
+# 1 Pertinent Information Gathering
 
 |SL.NO|Project Name| ELECTRICAL COMPONENT | MECHANICAL COMPONENT| Mechanism/working Principle Identified|Links|
 |:---:|:---:|:---:|:---:|:---:|:---:
