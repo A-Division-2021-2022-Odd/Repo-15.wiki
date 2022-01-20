@@ -12,4 +12,5 @@
 
 ## pugh chart
 
-|Dgsine objectives|
+|Design objectives|weights|design 1|design 2|design 3|design 4|
+|---|---|---|---|---|---|
