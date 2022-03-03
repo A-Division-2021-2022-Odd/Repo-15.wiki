@@ -7,5 +7,11 @@
 ### Circuit diagram
 ![image](https://user-images.githubusercontent.com/96654612/156510572-95040aa5-6fea-4be3-ba4d-7ac70a044063.png)
 
-
-
+# flow chart of movement system
+![flow chart](https://user-images.githubusercontent.com/96709324/156514020-b742721e-ad29-45bd-bae8-4cb0a814dc2d.png)
+## inner view of 3d model
+![my new](https://user-images.githubusercontent.com/96709324/156514059-28af2afa-1732-4047-8226-6b6a3dc1b927.png)
+## side view of 3d model
+![body](https://user-images.githubusercontent.com/96709324/156513982-225407eb-92b4-4dd6-8d81-a6f02ef35981.png)
+## circuit diagram
+![save 2](https://user-images.githubusercontent.com/96709324/156514090-5e59b385-211d-4151-887f-03d5a0006fb5.png)
